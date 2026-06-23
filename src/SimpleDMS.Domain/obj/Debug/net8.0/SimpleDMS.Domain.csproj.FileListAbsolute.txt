@@ -1,0 +1,12 @@
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Domain/bin/Debug/net8.0/SimpleDMS.Domain.deps.json
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Domain/bin/Debug/net8.0/SimpleDMS.Domain.dll
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Domain/bin/Debug/net8.0/SimpleDMS.Domain.pdb
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Domain/obj/Debug/net8.0/SimpleDMS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Domain/obj/Debug/net8.0/SimpleDMS.Domain.AssemblyInfoInputs.cache
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Domain/obj/Debug/net8.0/SimpleDMS.Domain.AssemblyInfo.cs
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Domain/obj/Debug/net8.0/SimpleDMS.Domain.csproj.CoreCompileInputs.cache
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Domain/obj/Debug/net8.0/SimpleDMS.Domain.sourcelink.json
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Domain/obj/Debug/net8.0/SimpleDMS.Domain.dll
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Domain/obj/Debug/net8.0/refint/SimpleDMS.Domain.dll
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Domain/obj/Debug/net8.0/SimpleDMS.Domain.pdb
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Domain/obj/Debug/net8.0/ref/SimpleDMS.Domain.dll

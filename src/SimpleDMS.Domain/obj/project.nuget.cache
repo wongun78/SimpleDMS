@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "bsVTialudH8=",
+  "success": true,
+  "projectFilePath": "/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Domain/SimpleDMS.Domain.csproj",
+  "expectedPackageFiles": [
+    "/Users/wongun78/.nuget/packages/microsoft.netcore.app.ref/8.0.27/microsoft.netcore.app.ref.8.0.27.nupkg.sha512",
+    "/Users/wongun78/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.27/microsoft.aspnetcore.app.ref.8.0.27.nupkg.sha512"
+  ],
+  "logs": []
+}

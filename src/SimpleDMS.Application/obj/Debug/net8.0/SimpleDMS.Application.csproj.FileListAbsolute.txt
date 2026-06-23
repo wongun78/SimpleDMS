@@ -1,0 +1,16 @@
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Application/bin/Debug/net8.0/SimpleDMS.Application.deps.json
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Application/bin/Debug/net8.0/SimpleDMS.Application.dll
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Application/bin/Debug/net8.0/SimpleDMS.Application.pdb
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Application/bin/Debug/net8.0/SimpleDMS.Domain.dll
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Application/bin/Debug/net8.0/SimpleDMS.Domain.pdb
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Application/obj/Debug/net8.0/SimpleDMS.Application.csproj.AssemblyReference.cache
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Application/obj/Debug/net8.0/SimpleDMS.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Application/obj/Debug/net8.0/SimpleDMS.Application.AssemblyInfoInputs.cache
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Application/obj/Debug/net8.0/SimpleDMS.Application.AssemblyInfo.cs
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Application/obj/Debug/net8.0/SimpleDMS.Application.csproj.CoreCompileInputs.cache
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Application/obj/Debug/net8.0/SimpleDMS.Application.sourcelink.json
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Application/obj/Debug/net8.0/SimpleDM.DA79BC0F.Up2Date
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Application/obj/Debug/net8.0/SimpleDMS.Application.dll
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Application/obj/Debug/net8.0/refint/SimpleDMS.Application.dll
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Application/obj/Debug/net8.0/SimpleDMS.Application.pdb
+/Users/wongun78/Vault/projects/SimpleDMS/src/SimpleDMS.Application/obj/Debug/net8.0/ref/SimpleDMS.Application.dll

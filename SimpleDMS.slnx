@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SimpleDMS.Api/SimpleDMS.Api.csproj" />
+    <Project Path="src/SimpleDMS.Application/SimpleDMS.Application.csproj" />
+    <Project Path="src/SimpleDMS.Domain/SimpleDMS.Domain.csproj" />
+    <Project Path="src/SimpleDMS.Infrastructure/SimpleDMS.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SimpleDMS.Application.Tests/SimpleDMS.Application.Tests.csproj" />
+  </Folder>
+</Solution>
